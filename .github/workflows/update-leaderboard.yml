@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -29,6 +29,19 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Create state branch if needed
+        run: |
+          branch=$(git ls-remote --heads origin refs/heads/leaderboard-state)
+          if [ -z "$branch" ]; then
+            git push origin HEAD:refs/heads/leaderboard-state
+          fi
+
+      - name: Check out state branch
+        uses: actions/checkout@v4
+        with:
+          ref: leaderboard-state
+          path: .leaderboard-state
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -39,6 +52,18 @@ jobs:
 
       - name: Generate leaderboard
         run: python src/rs_leaderboard/main.py
+        env:
+          LEADERBOARD_SNAPSHOT_PATH: .leaderboard-state/daily_snapshot.json
+
+      - name: Save daily snapshot
+        run: |
+          git -C .leaderboard-state config user.name "github-actions[bot]"
+          git -C .leaderboard-state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C .leaderboard-state add daily_snapshot.json
+          if ! git -C .leaderboard-state diff --cached --quiet; then
+            git -C .leaderboard-state commit -m "Update daily leaderboard snapshot"
+            git -C .leaderboard-state push origin HEAD:leaderboard-state
+          fi
 
       - name: Show fetch errors
         run: cat src/rs_leaderboard/errors.log

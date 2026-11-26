@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Daily leaderboard state
+src/rs_leaderboard/daily_snapshot.json
+.leaderboard-state/
