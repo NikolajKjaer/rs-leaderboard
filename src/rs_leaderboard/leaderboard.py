@@ -86,10 +86,26 @@ def render_table(
         f'<span class="player-group">{escape(data.player.group) if group_sizes is None else ("Total" if index % 2 == 0 else "Mean")}</span></th>'
         for index, data in enumerate(columns)
     )
+    is_group_table = group_sizes is not None
+    highest_quest_points = [
+        max(
+            (data.quest_points / divisors[index] for index, data in enumerate(columns)
+             if index % (2 if is_group_table else 1) == column_type
+             and data.quest_points >= 0),
+            default=None,
+        )
+        for column_type in range(2 if is_group_table else 1)
+    ]
     quest_cells = "".join(
-        f'<td class="quest-value">{format_value(data.quest_points, divisor)}</td>'
+        (
+            f'<td class="quest-value winner">{format_value(data.quest_points, divisor)}</td>'
+            if data.quest_points / divisor == highest_quest_points[
+                index % (2 if is_group_table else 1)
+            ]
+            else f'<td class="quest-value">{format_value(data.quest_points, divisor)}</td>'
+        )
         if data.quest_points >= 0 else '<td class="missing">&mdash;</td>'
-        for data, divisor in zip(columns, divisors)
+        for index, (data, divisor) in enumerate(zip(columns, divisors))
     )
     rows = "".join(
         render_skill_row(
