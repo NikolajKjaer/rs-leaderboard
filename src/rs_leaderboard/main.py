@@ -1,5 +1,6 @@
 import asyncio
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 if __package__:
     from .data import fetch_players, get_player_names
@@ -10,7 +11,7 @@ else:
 
 
 def main() -> None:
-    now = datetime.now()
+    now = datetime.now(ZoneInfo("Europe/Copenhagen"))
     players = get_player_names()
     results = asyncio.run(fetch_players(players))
 
