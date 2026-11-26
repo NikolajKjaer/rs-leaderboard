@@ -1,1110 +1,1110 @@
 {
-  "date": "2026-11-26",
-  "started_at": "2026-11-26T22:35:58+01:00",
+  "date": "2026-11-27",
+  "started_at": "2026-11-27T00:01:03+01:00",
   "players": {
     "Daddy Garn": {
       "quest_points": {
         "value": 37,
-        "recorded_at": "2026-11-26T22:35:58+01:00"
+        "recorded_at": "2026-11-27T00:01:03+01:00"
       },
       "skills": {
         "Overall": {
-          "level": 339,
-          "xp": 196737,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 342,
+          "xp": 207666,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Attack": {
           "level": 32,
           "xp": 16724,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Defence": {
           "level": 30,
           "xp": 13575,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Strength": {
           "level": 25,
           "xp": 7915,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hitpoints": {
           "level": 34,
           "xp": 20336,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Ranged": {
           "level": 5,
           "xp": 418,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Prayer": {
           "level": 23,
           "xp": 6526,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Magic": {
           "level": 23,
           "xp": 6858,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Cooking": {
           "level": 22,
           "xp": 6064,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Woodcutting": {
           "level": 5,
           "xp": 400,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fletching": {
           "level": 1,
           "xp": 10,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fishing": {
           "level": 7,
           "xp": 670,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Firemaking": {
           "level": 3,
           "xp": 200,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Crafting": {
           "level": 12,
           "xp": 1686,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Smithing": {
-          "level": 40,
-          "xp": 40210,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 43,
+          "xp": 51139,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Mining": {
           "level": 46,
           "xp": 73399,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Herblore": {
           "level": 3,
           "xp": 213,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Agility": {
           "level": 5,
           "xp": 388,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Thieving": {
           "level": 5,
           "xp": 388,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Slayer": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Farming": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Runecraft": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hunter": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Construction": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Summoning": {
           "level": 4,
           "xp": 276,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Dungeoneering": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Divination": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Invention": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Archaeology": {
           "level": 5,
           "xp": 481,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Necromancy": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         }
       }
     },
     "Bechdiff": {
       "quest_points": {
         "value": 34,
-        "recorded_at": "2026-11-26T22:35:58+01:00"
+        "recorded_at": "2026-11-27T00:01:03+01:00"
       },
       "skills": {
         "Overall": {
           "level": 306,
           "xp": 134275,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Attack": {
           "level": 33,
           "xp": 18308,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Defence": {
           "level": 33,
           "xp": 19292,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Strength": {
           "level": 33,
           "xp": 18308,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hitpoints": {
           "level": 36,
           "xp": 24824,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Ranged": {
           "level": 3,
           "xp": 271,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Prayer": {
           "level": 21,
           "xp": 5263,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Magic": {
           "level": 10,
           "xp": 1262,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Cooking": {
           "level": 18,
           "xp": 3796,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Woodcutting": {
           "level": 8,
           "xp": 925,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fletching": {
           "level": 2,
           "xp": 165,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fishing": {
           "level": 8,
           "xp": 810,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Firemaking": {
           "level": 2,
           "xp": 160,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Crafting": {
           "level": 4,
           "xp": 335,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Smithing": {
           "level": 33,
           "xp": 19733,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Mining": {
           "level": 33,
           "xp": 18996,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Herblore": {
           "level": 5,
           "xp": 388,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Agility": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Thieving": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Slayer": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Farming": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Runecraft": {
           "level": 3,
           "xp": 250,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hunter": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Construction": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Summoning": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Dungeoneering": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Divination": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Invention": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Archaeology": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Necromancy": {
           "level": 10,
           "xp": 1189,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         }
       }
     },
     "GertGulerod": {
       "quest_points": {
         "value": 24,
-        "recorded_at": "2026-11-26T22:35:58+01:00"
+        "recorded_at": "2026-11-27T00:01:03+01:00"
       },
       "skills": {
         "Overall": {
           "level": 204,
           "xp": 50622,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Attack": {
           "level": 9,
           "xp": 1082,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Defence": {
           "level": 30,
           "xp": 13497,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Strength": {
           "level": 9,
           "xp": 1082,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hitpoints": {
           "level": 25,
           "xp": 8372,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Ranged": {
           "level": 3,
           "xp": 227,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Prayer": {
           "level": 11,
           "xp": 1437,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Magic": {
           "level": 30,
           "xp": 13793,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Cooking": {
           "level": 13,
           "xp": 1896,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Woodcutting": {
           "level": 22,
           "xp": 5744,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fletching": {
           "level": 4,
           "xp": 289,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fishing": {
           "level": 6,
           "xp": 530,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Firemaking": {
           "level": 7,
           "xp": 676,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Crafting": {
           "level": 4,
           "xp": 350,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Smithing": {
           "level": 1,
           "xp": 32,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Mining": {
           "level": 3,
           "xp": 233,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Herblore": {
           "level": 5,
           "xp": 388,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Agility": {
           "level": 5,
           "xp": 388,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Thieving": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Slayer": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Farming": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Runecraft": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hunter": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Construction": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Summoning": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Dungeoneering": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Divination": {
           "level": 1,
           "xp": 20,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Invention": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Archaeology": {
           "level": 6,
           "xp": 586,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Necromancy": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         }
       }
     },
     "xyanzteiger": {
       "quest_points": {
         "value": 3,
-        "recorded_at": "2026-11-26T22:35:58+01:00"
+        "recorded_at": "2026-11-27T00:01:03+01:00"
       },
       "skills": {
         "Overall": {
           "level": 60,
           "xp": 4350,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Attack": {
           "level": 1,
           "xp": 23,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Defence": {
           "level": 1,
           "xp": 78,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Strength": {
           "level": 1,
           "xp": 23,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hitpoints": {
           "level": 10,
           "xp": 1213,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Ranged": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Prayer": {
           "level": 1,
           "xp": 4,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Magic": {
           "level": 1,
           "xp": 55,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Cooking": {
           "level": 5,
           "xp": 400,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Woodcutting": {
           "level": 12,
           "xp": 1712,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fletching": {
           "level": 1,
           "xp": 20,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fishing": {
           "level": 1,
           "xp": 10,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Firemaking": {
           "level": 4,
           "xp": 362,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Crafting": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Smithing": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Mining": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Herblore": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Agility": {
           "level": 1,
           "xp": 4,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Thieving": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Slayer": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Farming": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Runecraft": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hunter": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Construction": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Summoning": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Dungeoneering": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Divination": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Invention": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Archaeology": {
           "level": 5,
           "xp": 446,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Necromancy": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         }
       }
     },
     "Alagami": {
       "quest_points": {
         "value": 43,
-        "recorded_at": "2026-11-26T22:35:58+01:00"
+        "recorded_at": "2026-11-27T00:01:03+01:00"
       },
       "skills": {
         "Overall": {
-          "level": 542,
-          "xp": 527509,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 568,
+          "xp": 695325,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Attack": {
           "level": 7,
           "xp": 748,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Defence": {
           "level": 33,
           "xp": 18362,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Strength": {
           "level": 7,
           "xp": 748,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hitpoints": {
-          "level": 43,
-          "xp": 54329,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 46,
+          "xp": 72612,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Ranged": {
           "level": 30,
           "xp": 13426,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Prayer": {
           "level": 20,
-          "xp": 4477,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "xp": 4877,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Magic": {
-          "level": 51,
-          "xp": 115756,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 55,
+          "xp": 172404,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Cooking": {
-          "level": 34,
-          "xp": 22132,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 37,
+          "xp": 28831,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Woodcutting": {
-          "level": 30,
-          "xp": 14745,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 31,
+          "xp": 14845,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fletching": {
           "level": 40,
           "xp": 37262,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fishing": {
           "level": 50,
           "xp": 106230,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Firemaking": {
-          "level": 13,
-          "xp": 2000,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 14,
+          "xp": 2160,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Crafting": {
-          "level": 40,
-          "xp": 37621,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 44,
+          "xp": 57654,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Smithing": {
-          "level": 37,
-          "xp": 29976,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 40,
+          "xp": 39440,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Mining": {
-          "level": 43,
-          "xp": 53393,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "level": 50,
+          "xp": 109422,
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Herblore": {
           "level": 5,
           "xp": 388,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Agility": {
           "level": 5,
           "xp": 388,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Thieving": {
           "level": 1,
           "xp": 24,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Slayer": {
           "level": 3,
           "xp": 233,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Farming": {
           "level": 4,
           "xp": 301,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Runecraft": {
           "level": 30,
           "xp": 14110,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hunter": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Construction": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Summoning": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Dungeoneering": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Divination": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Invention": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Archaeology": {
           "level": 5,
           "xp": 446,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Necromancy": {
           "level": 5,
           "xp": 414,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         }
       }
     },
     "Rauh3_Fish": {
       "quest_points": {
         "value": 11,
-        "recorded_at": "2026-11-26T22:35:58+01:00"
+        "recorded_at": "2026-11-27T00:01:03+01:00"
       },
       "skills": {
         "Overall": {
           "level": 353,
           "xp": 145972,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Attack": {
           "level": 2,
           "xp": 168,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Defence": {
           "level": 21,
           "xp": 5167,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Strength": {
           "level": 2,
           "xp": 168,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hitpoints": {
           "level": 20,
           "xp": 4537,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Ranged": {
           "level": 6,
           "xp": 569,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Prayer": {
           "level": 13,
           "xp": 2106,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Magic": {
           "level": 26,
           "xp": 9454,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Cooking": {
           "level": 38,
           "xp": 32619,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Woodcutting": {
           "level": 17,
           "xp": 3225,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fletching": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fishing": {
           "level": 36,
           "xp": 25180,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Firemaking": {
           "level": 19,
           "xp": 4208,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Crafting": {
           "level": 29,
           "xp": 12043,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Smithing": {
           "level": 30,
           "xp": 14302,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Mining": {
           "level": 32,
           "xp": 17729,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Herblore": {
           "level": 1,
           "xp": 3,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Agility": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Thieving": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Slayer": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Farming": {
           "level": 1,
           "xp": 20,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Runecraft": {
           "level": 27,
           "xp": 10075,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hunter": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Construction": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Summoning": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Dungeoneering": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Divination": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Invention": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Archaeology": {
           "level": 19,
           "xp": 4099,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Necromancy": {
           "level": 4,
           "xp": 300,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         }
       }
     },
     "twcen": {
       "quest_points": {
         "value": 3,
-        "recorded_at": "2026-11-26T22:35:58+01:00"
+        "recorded_at": "2026-11-27T00:01:03+01:00"
       },
       "skills": {
         "Overall": {
           "level": 87,
           "xp": 8909,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Attack": {
           "level": 3,
           "xp": 226,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Defence": {
           "level": 4,
           "xp": 317,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Strength": {
           "level": 3,
           "xp": 226,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hitpoints": {
           "level": 10,
           "xp": 1355,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Ranged": {
           "level": 2,
           "xp": 169,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Prayer": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Magic": {
           "level": 2,
           "xp": 121,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Cooking": {
           "level": 5,
           "xp": 411,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Woodcutting": {
           "level": 1,
           "xp": 25,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fletching": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Fishing": {
           "level": 1,
           "xp": 20,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Firemaking": {
           "level": 1,
           "xp": 40,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Crafting": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Smithing": {
           "level": 10,
           "xp": 1162,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Mining": {
           "level": 13,
           "xp": 2012,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Herblore": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Agility": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Thieving": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Slayer": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Farming": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Runecraft": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Hunter": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Construction": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Summoning": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Dungeoneering": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Divination": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Invention": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Archaeology": {
           "level": 16,
           "xp": 2825,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         },
         "Necromancy": {
           "level": 1,
           "xp": 0,
-          "recorded_at": "2026-11-26T22:35:58+01:00"
+          "recorded_at": "2026-11-27T00:01:03+01:00"
         }
       }
     }
