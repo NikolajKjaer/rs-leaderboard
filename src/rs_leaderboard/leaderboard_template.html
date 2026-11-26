@@ -19,12 +19,13 @@
   header {
     background: #1d2d32;
     color: #fff;
-    padding: 28px 24px 30px;
+    padding: 28px 0 30px;
     border-top: 5px solid #c89b42;
     border-bottom: 1px solid #0f171a;
     box-shadow: 0 3px 10px rgba(19, 31, 34, 0.18);
   }
   .header-inner, main { max-width: 1440px; margin: 0 auto; }
+  .header-inner { padding: 0 24px; }
   .eyebrow {
     color: #dab86d;
     font-size: 11px;
@@ -122,7 +123,8 @@
   .quest-value { font-family: "Trebuchet MS", "Lucida Sans Unicode", sans-serif; font-size: 17px; color: #1d3b3e; }
   .missing { color: #adb6b2; }
   @media (max-width: 600px) {
-    header { padding: 24px 16px; }
+    header { padding: 24px 0; }
+    .header-inner { padding: 0 12px; }
     h1 { font-size: 29px; }
     main { padding: 20px 12px 32px; }
     th, td { min-width: 112px; padding: 12px; }
