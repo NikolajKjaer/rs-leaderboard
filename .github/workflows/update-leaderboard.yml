@@ -21,9 +21,6 @@ jobs:
   update-leaderboard:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Check out repository
@@ -81,6 +78,30 @@ jobs:
         with:
           path: public
 
+  deploy:
+    needs: update-leaderboard
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
-        id: deployment
+        id: first_attempt
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      # The artifact can be briefly invisible to the deploy API; retry once.
+      - name: Wait before retrying deployment
+        if: steps.first_attempt.outcome == 'failure'
+        run: sleep 20
+
+      - name: Retry deployment
+        id: retry
+        if: steps.first_attempt.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Expose page URL
+        id: deployment
+        run: echo "page_url=${{ steps.first_attempt.outputs.page_url || steps.retry.outputs.page_url }}" >> "$GITHUB_OUTPUT"
